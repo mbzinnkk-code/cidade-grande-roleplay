@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cidade Grande Roleplay — Regras & Suporte</title>
+  <meta name="description" content="Regras, whitelist e central de suporte do Cidade Grande Roleplay. Abra tickets, veja o FAQ e envie apelações de forma guiada.">
+  <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cidade Grande Roleplay — Regras & Suporte" />
+  <meta property="og:description" content="Regras, whitelist e central de suporte do Cidade Grande Roleplay. Abra tickets, veja o FAQ e envie apelações de forma guiada." />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://example.com/assets/images/og-image.png" />
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a class="brand" href="/" aria-label="Cidade Grande Roleplay — Início">
+        <span class="brand-mark" aria-hidden="true">CGR</span>
+        <span class="brand-name">Cidade Grande Roleplay</span>
+      </a>
+
+      <div class="header-actions">
+        <a class="discord" href="https://discord.gg/egA3rs6Hkz" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
+        <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Abrir menu">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav id="primaryNav" class="site-nav" role="navigation" aria-label="Navegação principal" aria-hidden="true">
+        <ul>
+          <li><a href="#regras">Regras</a></li>
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="#whitelist">Whitelist</a></li>
+          <li><a href="#penalidades">Penalidades</a></li>
+          <li><a href="#suporte">Suporte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main" tabindex="-1">
+    <section class="hero card" aria-labelledby="regras">
+      <h1 id="regras">Regras do Servidor</h1>
+      <p class="lead">Bem-vindo ao <strong>Cidade Grande Roleplay</strong>. Abaixo estão as regras completas e um centro de suporte otimizado para tirar dúvidas, abrir tickets e enviar apelações.</p>
+      <p class="important">⚠️ Violações podem resultar em advertência, kick, ban temporário ou ban permanente. Leia com atenção.</p>
+    </section>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação interna">
+        <nav>
+          <ul>
+            <li><a href="#resumo" class="small">Resumo Rápido</a></li>
+            <li><a href="#regras-detalhadas" class="small">Regras Detalhadas</a></li>
+            <li><a href="#whitelist" class="small">Whitelist</a></li>
+            <li><a href="#penalidades" class="small">Penalidades</a></li>
+            <li><a href="#suporte" class="small">Central de Suporte</a></li>
+          </ul>
+        </nav>
+
+        <div class="support-card">
+          <h4>Atendimento</h4>
+          <p>Abra um ticket no nosso Discord.</p>
+          <a class="btn btn-primary" href="https://discord.gg/egA3rs6Hkz" target="_blank" rel="noopener noreferrer">Abrir Ticket no Discord</a>
+        </div>
+
+        <div class="contact-card">
+          <h4>Staff Online</h4>
+          <ul>
+            <li>AdminChef — online: geralmente 18:00–23:00</li>
+            <li>ModLuz — online: 20:00–02:00</li>
+            <li>SuporteBot — responde tickets básicos</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="content">
+        <article id="resumo" class="card" aria-labelledby="resumo-title">
+          <h2 id="resumo-title">Resumo Rápido</h2>
+          <ul>
+            <li>Respeite outros jogadores — sem assédio ou discriminação.</li>
+            <li>Sem RDM/VDM — mate ou atropele apenas com justificativa RP.</li>
+            <li>Sem Power/Meta gaming — jogue dentro do personagem.</li>
+            <li>Reporte bugs à equipe; não explore falhas.</li>
+          </ul>
+        </article>
+
+        <article id="regras-detalhadas" class="card" aria-labelledby="regras-detalhadas-title">
+          <h2 id="regras-detalhadas-title">Regras Detalhadas</h2>
+
+          <h3>1 — Conduta</h3>
+          <ul>
+            <li><strong>Respeito:</strong> Proibido assédio, insultos, discriminação ou ameaças fora do RP. Exemplos: racismo, discursos de ódio — ban imediato.</li>
+            <li><strong>Griefing:</strong> Perseguir, atrapalhar e sabotar com a intenção de incomodar OOC é proibido.</li>
+          </ul>
+
+          <h3>2 — Roleplay (RP)</h3>
+          <ul>
+            <li><strong>RDM:</strong> Matar sem motivo RP válido é proibido.</li>
+            <li><strong>VDM:</strong> Atropelar com intenção fora de contexto é proibido.</li>
+            <li><strong>Powergaming:</strong> Não force ações impossíveis ou sem dar chance de reação.</li>
+            <li><strong>Metagaming:</strong> Informações OOC (Discord, streams) não podem ser usadas IC.</li>
+            <li><strong>Combat logging:</strong> Desconectar para evitar consequências é tratado como se tivesse permanecido online.</li>
+          </ul>
+
+          <h3>3 — Exploits, Bugs e Economia</h3>
+          <ul>
+            <li>Explorar bugs/cheats: ban imediato até investigação.</li>
+            <li>Abuso de economia (duplicar itens/dinheiro): reversão de ganhos e punição.</li>
+          </ul>
+
+          <h3>4 — Veículos e Propriedades</h3>
+          <ul>
+            <li>Não obstrua tráfego; siga regras de estacionamento RP.</li>
+            <li>Vendas/transferências fora das mecânicas podem ser consideradas exploit.</li>
+          </ul>
+
+          <h3>5 — Personagens e Whitelist</h3>
+          <ul>
+            <li>Nomes plausíveis e não ofensivos.</li>
+            <li>Alts: informe a staff; abuso será punido.</li>
+          </ul>
+
+          <details class="accordion">
+            <summary>Exemplos práticos (clique para abrir)</summary>
+            <ol>
+              <li>Atirar em alguém porque "ficou com raiva" sem roleplay é RDM.</li>
+              <li>Usar informação do Discord para caçar um jogador IC é metagame.</li>
+              <li>Exploits de respawn/loot devem ser reportados — não utilizados.</li>
+            </ol>
+          </details>
+        </article>
+
+        <article id="whitelist" class="card" aria-labelledby="whitelist-title">
+          <h2 id="whitelist-title">Whitelist</h2>
+          <p>Processo simples: crie uma bio curta, explique o conceito do personagem e responda perguntas básicas sobre RP.</p>
+          <ol>
+            <li>Nome, idade, profissão e traço marcante.</li>
+            <li>Motivação: por que seu personagem age assim?</li>
+            <li>Exemplo rápido de interação (1 parágrafo).</li>
+          </ol>
+        </article>
+
+        <article id="penalidades" class="card" aria-labelledby="penalidades-title">
+          <h2 id="penalidades-title">Penalidades</h2>
+          <p>As penalidades variam conforme gravidade e reincidência. Exemplos:</p>
+          <ul>
+            <li>Warning (advertência)</li>
+            <li>Kick (removido da sessão)</li>
+            <li>Ban temporário</li>
+            <li>Ban permanente</li>
+            <li>Sanções in-game: perda de bens, reset de itens</li>
+          </ul>
+        </article>
+
+        <article id="suporte" class="card" aria-labelledby="suporte-title">
+          <h2 id="suporte-title">Central de Suporte</h2>
+
+          <div class="tabs" role="tablist" aria-label="Central de suporte">
+            <button class="tab-btn" role="tab" aria-selected="true" data-tab="faq" id="tab-faq">FAQ</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="ticket" id="tab-ticket">Abrir Ticket</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="report" id="tab-report">Reportar Jogador</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="appeal" id="tab-appeal">Apelação</button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel" data-panel="faq" role="tabpanel" aria-labelledby="tab-faq">
+              <h3>Perguntas Frequentes</h3>
+              <div class="faq">
+                <button class="faq-q" aria-expanded="false">Como abro um ticket?</button>
+                <div class="faq-a" hidden>Entre no Discord e abra um ticket pelo canal #suporte → selecione "Ticket: Jogador" e preencha as informações necessárias.</div>
+
+                <button class="faq-q" aria-expanded="false">Quanto tempo demora o suporte?</button>
+                <div class="faq-a" hidden>Tempo médio: 1–48 horas, dependendo da fila e da gravidade.</div>
+
+                <button class="faq-q" aria-expanded="false">Posso apelar de um ban?</button>
+                <div class="faq-a" hidden>Sim — use o formulário de Apelação abaixo para gerar a mensagem padrão e cole no canal de appeals do Discord.</div>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="ticket" role="tabpanel" aria-labelledby="tab-ticket" hidden>
+              <h3>Abrir Ticket</h3>
+              <p>O método preferencial é via Discord. Clique no botão para abrir o servidor:</p>
+              <a class="btn btn-primary" href="https://discord.gg/egA3rs6Hkz" target="_blank" rel="noopener noreferrer">Entrar no Discord e Abrir Ticket</a>
+
+              <hr/>
+
+              <h4>Informações úteis para incluir</h4>
+              <ul>
+                <li>Seu nick/ID no servidor</li>
+                <li>Resumo da ocorrência</li>
+                <li>Data/hora aproximada</li>
+                <li>Provas (screenshots, vídeos, logs)</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" data-panel="report" role="tabpanel" aria-labelledby="tab-report" hidden>
+              <h3>Reportar Jogador</h3>
+              <form id="reportForm" class="form">
+                <label for="report-player">Nick/ID do jogador</label>
+                <input id="report-player" name="player" required/>
+
+                <label for="report-time">Data/Hora (aprox.)</label>
+                <input id="report-time" name="time" placeholder="2025-11-09 21:30" />
+
+                <label for="report-desc">Descrição (o que aconteceu)</label>
+                <textarea id="report-desc" name="desc" rows="5" required></textarea>
+
+                <label for="report-evidence">Links de prova (opcional)</label>
+                <input id="report-evidence" name="evidence" placeholder="URL do vídeo / screenshot" />
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Gerar mensagem de report</button>
+                  <button type="button" id="reportCopyBtn" class="btn">Copiar mensagem</button>
+                </div>
+              </form>
+              <p class="muted">O formulário gera uma mensagem pronta para colar no ticket do Discord. Não transmitimos dados automaticamente.</p>
+              <pre id="reportOutput" class="output" aria-live="polite"></pre>
+            </div>
+
+            <div class="tab-panel" data-panel="appeal" role="tabpanel" aria-labelledby="tab-appeal" hidden>
+              <h3>Apelação</h3>
+              <p>Use o formulário abaixo para criar uma apelação clara e objetiva. Após gerar, cole no canal de appeals do Discord.</p>
+
+              <form id="appealForm" class="form">
+                <label for="appeal-player">Seu Nick/ID</label>
+                <input id="appeal-player" name="player" required/>
+
+                <label for="appeal-ban-date">Data do ban</label>
+                <input id="appeal-ban-date" name="banDate" placeholder="2025-11-08" />
+
+                <label for="appeal-reason">Motivo do ban (conforme notificação)</label>
+                <input id="appeal-reason" name="reason" />
+
+                <label for="appeal-justification">Justificativa / Contexto (seja objetivo)</label>
+                <textarea id="appeal-justification" name="just" rows="5" required></textarea>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Gerar apelação</button>
+                  <button type="button" id="appealCopyBtn" class="btn">Copiar apelação</button>
+                </div>
+              </form>
+
+              <pre id="appealOutput" class="output" aria-live="polite"></pre>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="year">2025</span> Cidade Grande Roleplay — Todos os direitos reservados.</p>
+      <p class="muted">Links úteis: <a href="https://discord.gg/egA3rs6Hkz" target="_blank" rel="noopener noreferrer">Discord</a> • <a href="/">Home</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
